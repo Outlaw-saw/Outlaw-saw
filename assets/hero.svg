@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="Wanted poster for Outlaw-saw">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.08"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="920" height="300" fill="#eadfc6"/>
+  <rect width="920" height="300" filter="url(#grain)" opacity="0.6"/>
+
+  <rect x="14" y="14" width="892" height="272" fill="none" stroke="#241a12" stroke-width="4"/>
+  <rect x="24" y="24" width="872" height="252" fill="none" stroke="#241a12" stroke-width="1.2"/>
+
+  <g fill="#241a12">
+    <circle cx="14" cy="14" r="3"/>
+    <circle cx="906" cy="14" r="3"/>
+    <circle cx="14" cy="286" r="3"/>
+    <circle cx="906" cy="286" r="3"/>
+  </g>
+
+  <g transform="rotate(-11 806 84)" opacity="0.85">
+    <rect x="716" y="52" width="180" height="64" fill="none" stroke="#8f2b23" stroke-width="3"/>
+    <rect x="722" y="58" width="168" height="52" fill="none" stroke="#8f2b23" stroke-width="1"/>
+    <text x="806" y="96" text-anchor="middle" font-family="'Courier New', monospace" font-size="30" font-weight="bold" letter-spacing="6" fill="#8f2b23">WANTED</text>
+  </g>
+
+  <text x="460" y="64" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" letter-spacing="9" fill="#6b563f">DEAD OR ALIVE</text>
+
+  <text x="460" y="142" text-anchor="middle" font-family="'Rye', 'Bookman Old Style', Georgia, serif" font-size="62" letter-spacing="10" fill="#241a12">OUTLAW-SAW</text>
+
+  <g stroke="#6b563f" stroke-width="1.2">
+    <line x1="180" y1="170" x2="408" y2="170"/>
+    <line x1="512" y1="170" x2="740" y2="170"/>
+  </g>
+  <text x="460" y="176" text-anchor="middle" font-size="16" fill="#8f2b23">&#9733;</text>
+
+  <text x="460" y="214" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" fill="#3a2a1c">&#8220;Be loyal to what matters.&#8221;</text>
+
+  <text x="460" y="252" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" letter-spacing="4" fill="#6b563f">PYTHON &#183; TYPESCRIPT &#183; C++ &#183; FLASK &#183; NEXT.JS</text>
+
+  <g fill="#241a12" opacity="0.65">
+    <circle cx="120" cy="234" r="4"/>
+    <circle cx="120" cy="234" r="7" fill="none" stroke="#241a12" stroke-width="1" opacity="0.5"/>
+    <circle cx="120" cy="234" r="10" fill="none" stroke="#241a12" stroke-width="0.6" opacity="0.3"/>
+    <circle cx="812" cy="234" r="4"/>
+    <circle cx="812" cy="234" r="7" fill="none" stroke="#241a12" stroke-width="1" opacity="0.5"/>
+    <circle cx="812" cy="234" r="10" fill="none" stroke="#241a12" stroke-width="0.6" opacity="0.3"/>
+  </g>
+</svg>
