@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Dotted portrait of Raghav" width="100%">
-
 # Howdy, I’m Raghav
 
 **I build small things that work, instead of big things that almost do.**
