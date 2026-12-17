@@ -1,0 +1,44 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    # Every 3 hours. GitHub runs schedules in UTC and can start them a few
+    # minutes late when the runners are busy.
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/update_cards.py"
+      - ".github/workflows/refresh-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-cards
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Redraw the cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 tools/update_cards.py
+
+      - name: Keep the change if anything moved
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards
+          if git diff --cached --quiet; then
+            echo "Cards are already up to date."
+          else
+            git commit -m "chore: refresh profile cards"
+            git push
+          fi
