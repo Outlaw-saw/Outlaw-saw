@@ -30,9 +30,19 @@
 ## The trail so far
 
 <p>
+  <img src="./cards/heatmap.svg" alt="Contribution trail, redrawn every 3 hours" width="100%" />
+</p>
+
+<p>
+  <img src="./cards/activity.svg" alt="Latest commits, redrawn every 3 hours" width="100%" />
+</p>
+
+<p>
   <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Outlaw-saw&show_icons=true&hide_title=true&hide_border=true&bg_color=eadfc6&text_color=241a12&icon_color=8f2b23&include_all_commits=true&count_private=true" />
   <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Outlaw-saw&layout=compact&hide_title=true&hide_border=true&bg_color=eadfc6&text_color=241a12&langs_count=6" />
 </p>
+
+<sub>Both cards are redrawn from my public activity every 3 hours by a GitHub Action.</sub>
 
 ## Camps I've set up
 
