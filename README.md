@@ -1,11 +1,6 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Wanted: Outlaw-saw" width="100%" />
+  <img src="./assets/hero.svg" alt="Dotted portrait of Outlaw-saw" width="100%" />
 </div>
-
-<br/>
-
-> &#8220;Be loyal to what matters.&#8221;
-> <sub>&mdash; Arthur Morgan, and also my commit history</sub>
 
 ## The short version
 
